@@ -32,6 +32,8 @@ This dashboard is designed to answer the following business questions:
 ## 2. Top Selling Products
 <center><img src="Asset/Total Sales by ProductName.png"></img></center>
 
+<center><img src="Asset/Total Profit by ProductName.png"></img></center>
+
 - Insight: The top-selling products by sales volume are WindCutter S, Velocity Pro, HydroFlask 750ml, and Summit Pro 500. WindCutter S also emerged as the product with the highest profit. This indicates that the product is not only a high-volume seller but also yields the greatest returns.
 - Recommendation: Prioritize inventory stock for these specific products, feature them as hero products in upcoming marketing campaigns, and implement cross-selling strategies with other complementary products.
 ## 3. Sales by Category
