@@ -54,3 +54,10 @@ This dashboard is designed to answer the following business questions:
 
 - Insight: North America stands as the largest market for the company. Meanwhile, the Asia and Australia regions still hold significant untapped growth opportunities.
 - Recommendation: Maintain and defend market share in North America, scale up digital marketing efforts targeting Asia, and build strategic partnerships with local distributors.
+
+# Business Recommendations
+Short-Term: Focus promotional efforts on WindCutter S, increase stock levels ahead of Quarter 2, and introduce Bikes + Accessories product bundles.
+
+Medium-Term: Focus on increasing the Average Order Value (AOV), optimize Clothing category sales, and conduct a deeper analysis to identify the root cause of the Quarter 3 dip.
+
+Long-Term: Diversify revenue streams, expand market reach into Asia, and fully establish a real-time KPI monitoring dashboard infrastructure.
