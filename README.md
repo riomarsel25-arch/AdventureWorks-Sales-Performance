@@ -60,19 +60,13 @@ This dashboard is designed to answer the following business questions:
 # Key Findings
 From the analysis, it can be concluded that:
 
-  ✅ Total Sales reached 1.42M.
-  
-  ✅ Profit Margin is strong at nearly 42%.
-  
-  ✅ WindCutter S is the top-performing product in terms of both Sales and Profit.
-  
-  ✅ Bikes remain the primary category, contributing over 57% of revenue.
-  
-  ✅ The highest sales performance occurred in Quarter 2.
-  
-  ✅ Average Sales per Order dropped in Quarter 3, which requires strategic attention.
-  
-  ✅ North America is currently the company's largest market.
+- Total Sales reached 1.42M.
+- Profit Margin is strong at nearly 42%.
+- WindCutter S is the top-performing product in terms of both Sales and Profit.
+- Bikes remain the primary category, contributing over 57% of revenue.
+- The highest sales performance occurred in Quarter 2.
+- Average Sales per Order dropped in Quarter 3, which requires strategic attention.
+- North America is currently the company's largest market.
 
 # Business Recommendations
 - Short-Term: Focus promotional efforts on WindCutter S, increase stock levels ahead of Quarter 2, and introduce Bikes + Accessories product bundles.
