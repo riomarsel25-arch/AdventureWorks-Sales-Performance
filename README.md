@@ -57,9 +57,26 @@ This dashboard is designed to answer the following business questions:
 - Insight: North America stands as the largest market for the company. Meanwhile, the Asia and Australia regions still hold significant untapped growth opportunities.
 - Recommendation: Maintain and defend market share in North America, scale up digital marketing efforts targeting Asia, and build strategic partnerships with local distributors.
 
+# Key Findings
+From the analysis, it can be concluded that:
+
+  ✅ Total Sales reached 1.42M.
+  
+  ✅ Profit Margin is strong at nearly 42%.
+  
+  ✅ WindCutter S is the top-performing product in terms of both Sales and Profit.
+  
+  ✅ Bikes remain the primary category, contributing over 57% of revenue.
+  
+  ✅ The highest sales performance occurred in Quarter 2.
+  
+  ✅ Average Sales per Order dropped in Quarter 3, which requires strategic attention.
+  
+  ✅ North America is currently the company's largest market.
+
 # Business Recommendations
-Short-Term: Focus promotional efforts on WindCutter S, increase stock levels ahead of Quarter 2, and introduce Bikes + Accessories product bundles.
+- Short-Term: Focus promotional efforts on WindCutter S, increase stock levels ahead of Quarter 2, and introduce Bikes + Accessories product bundles.
 
-Medium-Term: Focus on increasing the Average Order Value (AOV), optimize Clothing category sales, and conduct a deeper analysis to identify the root cause of the Quarter 3 dip.
+- Medium-Term: Focus on increasing the Average Order Value (AOV), optimize Clothing category sales, and conduct a deeper analysis to identify the root cause of the Quarter 3 dip.
 
-Long-Term: Diversify revenue streams, expand market reach into Asia, and fully establish a real-time KPI monitoring dashboard infrastructure.
+- Long-Term: Diversify revenue streams, expand market reach into Asia, and fully establish a real-time KPI monitoring dashboard infrastructure.
